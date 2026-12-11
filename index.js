@@ -2,7 +2,7 @@
 //console.log(`Hello, ${name}! Welcome! Lets play a number guessing game!`);
 
 const min=1;
-const max=5;
+const max=100;
 let running=true;
 let attempts=0;
 var guess;
